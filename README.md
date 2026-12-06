@@ -25,3 +25,19 @@ The model achieved an average explanation quality score of 6.119/8. Statistical 
 ## Research Limitations
 
 Results are based on preliminary single-reviewer reference annotations. Additional human semantic audits and final error-case adjudication remain pending. Confidence calibration using Brier score and ECE has not been completed for the expanded experiment.
+
+## Research Data & Supplementary Materials
+
+[Access Complete Research Resources on Google Drive](https://drive.google.com/drive/folders/1F41WtvX4ZHY1Q2N4ZrE1Mg9voXn-31Ga)
+
+### Available Resources
+
+- Research datasets and preprocessed data
+- Experimental results and model predictions
+- Classification metrics and performance evaluation
+- Statistical analysis and confidence intervals
+- Confusion matrices, graphs, and visualizations
+- Evidence-condition analysis
+- Human annotation and validation materials
+- Research documentation and supplementary materials
+- Corrected publication package
